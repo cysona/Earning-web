@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b18">
+  <title>Earnig | Play & Earn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">E</span><span>EARNIG</span></div>
+      <div class="wallet">🪙 <span id="coinCount">0</span></div>
+    </header>
+
+    <section class="hero">
+      <div class="game-mark"><span>X</span><span>O</span><span>X</span></div>
+      <p class="eyebrow">WELCOME TO EARNIG</p>
+      <h1>PLAY <span>&amp; EARN</span></h1>
+      <p class="subtitle">Play games, challenge yourself and have fun.</p>
+    </section>
+
+    <section class="games">
+      <h2>Choose your game mode</h2>
+      <button class="primary" id="singleBtn">SINGLE PLAYER <span>→</span></button>
+      <button class="secondary" id="twoBtn">TWO PLAYERS <span>→</span></button>
+      <button class="ad-btn" id="adBtn">▶ &nbsp; WATCH ADS &amp; COLLECT COINS</button>
+      <p class="hint">Demo preview · Ads and real rewards are not connected yet.</p>
+    </section>
+
+    <section class="game-panel hidden" id="gamePanel">
+      <div class="game-head">
+        <div><p class="eyebrow">TIC TAC TOE</p><h2 id="gameTitle">Your turn</h2></div>
+        <button class="small-btn" id="backBtn">Back</button>
+      </div>
+      <div class="board" id="board" aria-label="Tic tac toe board">
+        <button class="cell" data-cell="0"></button><button class="cell" data-cell="1"></button><button class="cell" data-cell="2"></button>
+        <button class="cell" data-cell="3"></button><button class="cell" data-cell="4"></button><button class="cell" data-cell="5"></button>
+        <button class="cell" data-cell="6"></button><button class="cell" data-cell="7"></button><button class="cell" data-cell="8"></button>
+      </div>
+      <p class="game-message" id="gameMessage">X starts first.</p>
+      <button class="primary" id="restartBtn">PLAY AGAIN</button>
+    </section>
+
+    <nav class="bottom-nav">
+      <a class="active" href="#home">⌂<small>Home</small></a>
+      <a href="#redeem" id="redeemLink">◇<small>Redeem</small></a>
+      <a href="#referral" id="referralLink">♧<small>Referral</small></a>
+    </nav>
+    <footer>Earnig demo website · Rewards are not live</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
