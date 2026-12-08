@@ -28,3 +28,4 @@ window.db = db;
 window.googleProvider = googleProvider;
 
 console.log("Earnig Firebase connected!");
+export { auth, db, googleProvider };
