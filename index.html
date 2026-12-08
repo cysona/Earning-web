@@ -1,15 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090b18"><title>Earnig | Play & Earn</title>
-  <link rel="stylesheet" href="style.css?v=4">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08080d">
+<title>Earnig | Play & Earn</title>
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <main class="app">
   <header class="topbar">
     <a class="brand" href="#home" data-page="home"><span class="brand-mark">E</span><span>EARNIG</span></a>
-    <div class="wallet">🪙 <span id="coinCount">0</span></div>
+    <div class="wallet">💎 <span id="coinCount">0</span></div>
   </header>
 
   <section id="homePage" class="page active-page">
@@ -22,7 +24,7 @@
       <h2>Choose your game mode</h2>
       <button class="primary" id="singleBtn">SINGLE PLAYER <span>→</span></button>
       <button class="secondary" id="twoBtn">TWO PLAYERS <span>→</span></button>
-      <p class="hint">Game coins shown here are demo-only until secure accounts are connected.</p>
+      <p class="hint">Game coins are demo-only until secure accounts and server validation are connected.</p>
     </section>
   </section>
 
@@ -38,50 +40,79 @@
   </section>
 
   <section id="adsPage" class="page">
-    <div class="page-heading"><p class="eyebrow">OPTIONAL BONUS</p><h1>Watch Ads</h1><p class="subtitle">Ad-supported extras will be enabled only after policy review and provider approval.</p></div>
+    <div class="page-heading"><p class="eyebrow">EARNIG BONUS</p><h1>Watch Ads</h1><p class="subtitle">Discover sponsored content and support Earnig.</p></div>
     <section class="panel">
-      <div class="stat-row"><div><span class="muted">Daily ad limit</span><h2>0 / 10</h2></div><div class="stat-icon">▶</div></div>
-      <div class="progress"><span style="width:0%"></span></div>
-      <div class="notice"><strong>Not connected yet</strong><p>No advertisement will play and no reward will be credited in this preview.</p></div>
-      <button class="ad-btn" id="adBtn" disabled>ADS COMING AFTER APPROVAL</button>
-      <p class="hint">Ad rewards cannot be cash, gift cards, or points convertible into them under Google AdMob rewarded-ad rules.</p>
+      <div class="ad-visual"><span>▶</span></div>
+      <h2 class="center">Ad rewards are being prepared</h2>
+      <p class="muted center">We will only show ads after the advertising account and policy setup are approved.</p>
+      <div class="notice"><strong>Why is reward watching unavailable?</strong><p>Gift cards and other cash-like rewards cannot be offered as direct AdMob rewarded-ad rewards. We will not show fake ads or add coins without a verified event.</p></div>
+      <div class="stat-row"><span class="muted">Daily ad limit planned</span><strong>10</strong></div>
+      <button class="ad-btn" disabled>COMING SOON</button>
     </section>
   </section>
 
   <section id="redeemPage" class="page">
-    <div class="page-heading"><p class="eyebrow">REWARDS STORE</p><h1>Redeem</h1><p class="subtitle">Choose a reward to see its demo coin requirement.</p></div>
-    <section class="panel">
-      <div class="balance-line"><span>Available demo coins</span><strong>🪙 <span id="redeemBalance">0</span></strong></div>
-      <h2 class="section-title">Google Pay vouchers</h2>
-      <div class="reward-grid">
-        <button class="reward" data-cost="2000" data-name="Google Pay voucher ₹20"><b>₹20</b><small>2,000 coins</small></button>
-        <button class="reward" data-cost="3500" data-name="Google Pay voucher ₹35"><b>₹35</b><small>3,500 coins</small></button>
-        <button class="reward" data-cost="5000" data-name="Google Pay voucher ₹50"><b>₹50</b><small>5,000 coins</small></button>
-        <button class="reward" data-cost="10000" data-name="Google Pay voucher ₹100"><b>₹100</b><small>10,000 coins</small></button>
-      </div>
-      <h2 class="section-title">Amazon gift cards</h2>
-      <div class="reward-grid">
-        <button class="reward" data-cost="2000" data-name="Amazon gift card ₹20"><b>₹20</b><small>2,000 coins</small></button>
-        <button class="reward" data-cost="3500" data-name="Amazon gift card ₹35"><b>₹35</b><small>3,500 coins</small></button>
-        <button class="reward" data-cost="5000" data-name="Amazon gift card ₹50"><b>₹50</b><small>5,000 coins</small></button>
-        <button class="reward" data-cost="10000" data-name="Amazon gift card ₹100"><b>₹100</b><small>10,000 coins</small></button>
-      </div>
-      <div class="notice"><strong>Redemption is not active</strong><p>Real vouchers must be purchased and added by the site owner. This preview does not issue codes or submit real requests.</p></div>
-    </section>
+    <div class="redeem-head">
+      <p class="eyebrow">EARNIG REWARDS STORE</p>
+      <h1>Redeem Rewards</h1>
+      <div class="balance-pill">YOUR BALANCE <strong>💎 <span id="redeemBalance">0</span></strong></div>
+      <p class="subtitle">Choose a gift card or voucher. Requests will open once genuine voucher stock and secure accounts are connected.</p>
+    </div>
+
+    <h2 class="catalog-title">Google Play Gift Cards</h2>
+    <div class="reward-grid google-grid">
+      <article class="reward-card">
+        <div class="brand-tile play-tile"><span class="play-triangle">▶</span><small>Google Play</small></div>
+        <div class="reward-value">₹500</div><button class="gem-button" data-reward="Google Play Gift Card" data-value="₹500" data-cost="1000">💎 <b>1K</b></button>
+      </article>
+      <article class="reward-card">
+        <div class="brand-tile play-tile"><span class="play-triangle">▶</span><small>Google Play</small></div>
+        <div class="reward-value">₹1000</div><button class="gem-button" data-reward="Google Play Gift Card" data-value="₹1000" data-cost="2000">💎 <b>2K</b></button>
+      </article>
+    </div>
+
+    <h2 class="catalog-title">Amazon Pay Gift Cards</h2>
+    <div class="reward-grid three-grid">
+      <article class="reward-card">
+        <div class="brand-tile amazon-tile"><b>amazon pay</b><span>▰</span></div>
+        <div class="reward-value">₹5000</div><button class="gem-button" data-reward="Amazon Pay Gift Card" data-value="₹5000" data-cost="2500">💎 <b>2.5K</b></button>
+      </article>
+      <article class="reward-card">
+        <div class="brand-tile amazon-tile"><b>amazon pay</b><span>▰</span></div>
+        <div class="reward-value">₹250</div><button class="gem-button" data-reward="Amazon Pay Gift Card" data-value="₹250" data-cost="500">💎 <b>500</b></button>
+      </article>
+      <article class="reward-card">
+        <div class="brand-tile amazon-tile"><b>amazon pay</b><span>▰</span></div>
+        <div class="reward-value">₹1000</div><button class="gem-button" data-reward="Amazon Pay Gift Card" data-value="₹1000" data-cost="1000">💎 <b>1K</b></button>
+      </article>
+    </div>
+
+    <h2 class="catalog-title">Amazon Pay Vouchers</h2>
+    <div class="reward-grid google-grid">
+      <article class="reward-card">
+        <div class="brand-tile voucher-tile"><b>amazon pay</b></div>
+        <div class="reward-value">₹250</div><button class="gem-button" data-reward="Amazon Pay Voucher" data-value="₹250" data-cost="500">💎 <b>500</b></button>
+      </article>
+      <article class="reward-card">
+        <div class="brand-tile voucher-tile"><b>amazon pay</b></div>
+        <div class="reward-value">₹500</div><button class="gem-button" data-reward="Amazon Pay Voucher" data-value="₹500" data-cost="1000">💎 <b>1K</b></button>
+      </article>
+    </div>
+    <div class="notice catalog-notice"><strong>Voucher availability</strong><p>Displayed denominations and coin prices are reference-layout placeholders, not confirmed offers. Actual denominations, pricing and stock must be verified before redemption is enabled.</p></div>
   </section>
 
   <section id="referralPage" class="page">
-    <div class="page-heading"><p class="eyebrow">INVITE &amp; GROW</p><h1>Referral</h1><p class="subtitle">Invite friends once accounts and referral tracking are connected.</p></div>
-    <section class="panel">
-      <div class="ref-hero"><div class="ref-icon">♧</div><h2>Invite your friends</h2><p class="muted">Share your personal invite link with friends.</p></div>
+    <div class="page-heading"><p class="eyebrow">INVITE &amp; GROW</p><h1>Referral</h1><p class="subtitle">Invite friends to join Earnig.</p></div>
+    <section class="panel referral-panel">
+      <div class="ref-hero"><div class="ref-icon">♧</div><h2>Invite your friends</h2><p class="muted">Share your invite link when your account is connected.</p></div>
       <div class="ref-rewards">
-        <div><strong>150 coins</strong><small>New user signup bonus</small></div>
-        <div><strong>200 coins</strong><small>Referrer bonus</small></div>
+        <div><strong>150 💎</strong><small>New user signup bonus*</small></div>
+        <div><strong>200 💎</strong><small>Referrer bonus*</small></div>
       </div>
-      <label class="field-label" for="refCode">Demo referral code</label>
+      <label class="field-label" for="refCode">Preview referral code</label>
       <div class="copy-row"><input id="refCode" value="EARNIG-DEMO" readonly><button id="copyCode">COPY</button></div>
       <button class="primary" id="shareLink">SHARE INVITE LINK</button>
-      <div class="notice"><strong>Referral tracking not connected</strong><p>These are planned bonus values only. No signup or referral coins are credited in this preview. Secure tracking will be added with user accounts and anti-fraud checks.</p></div>
+      <div class="notice"><strong>Referral activation pending</strong><p>*Bonus amounts are planned only. Real codes, signup validation, one-time crediting and fraud prevention require user login and a secure backend.</p></div>
     </section>
   </section>
 
@@ -91,7 +122,19 @@
     <a href="#redeem" data-page="redeem">◇<small>Redeem</small></a>
     <a href="#referral" data-page="referral">♧<small>Referral</small></a>
   </nav>
-  <footer>Earnig preview · Ads, referrals and redemptions are not live</footer>
+  <footer>Earnig preview · Rewards and referrals are not live yet</footer>
 </main>
-<script src="app.js?v=4"></script>
+
+<div class="modal-backdrop hidden" id="rewardModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+    <p class="eyebrow">REWARD DETAILS</p>
+    <h2 id="modalTitle">Gift card</h2>
+    <div class="modal-value" id="modalValue">₹500</div>
+    <p>Required coins: <strong id="modalCost">1,000</strong></p>
+    <p class="muted">This is a catalogue preview. No coins will be deducted and no voucher request will be sent until the secure redemption backend and genuine voucher stock are ready.</p>
+    <button class="primary" id="modalDone">GOT IT</button>
+  </div>
+</div>
+<script src="app.js?v=5"></script>
 </body></html>
