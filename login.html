@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Earnig - Login</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #080817;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+    .card {
+      width: min(85%, 380px);
+      padding: 25px;
+      background: #17172d;
+      border-radius: 20px;
+      text-align: center;
+    }
+    input, button {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 14px;
+      margin: 9px 0;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+    input {
+      background: #0c0c1c;
+      color: white;
+      border: 1px solid #444;
+    }
+    button {
+      border: 0;
+      background: linear-gradient(90deg,#713cff,#d13de5);
+      color: white;
+      font-weight: bold;
+    }
+    #message { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>EARNIG</h1>
+    <h2>Welcome Back</h2>
+
+    <input id="email" type="email" placeholder="Email address">
+    <input id="password" type="password" placeholder="Password">
+
+    <button id="signup">Create Account</button>
+    <button id="login">Login</button>
+    <button id="google">Continue with Google</button>
+
+    <p id="message"></p>
+  </div>
+
+  <script type="module">
+    import "./auth.js";
+    import { auth } from "./firebase.js";
+    import { onAuthStateChanged }
+      from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+
+    const email = document.getElementById("email");
+    const password = document.getElementById("password");
+    const message = document.getElementById("message");
+
+    document.getElementById("signup").onclick = async () => {
+      try {
+        await window.earnigSignup(email.value, password.value);
+        message.textContent = "Account created!";
+        location.href = "index.html";
+      } catch (e) {
+        message.textContent = e.message;
+      }
+    };
+
+    document.getElementById("login").onclick = async () => {
+      try {
+        await window.earnigLogin(email.value, password.value);
+        location.href = "index.html";
+      } catch (e) {
+        message.textContent = e.message;
+      }
+    };
+
+    document.getElementById("google").onclick = async () => {
+      try {
+        await window.earnigGoogleLogin();
+      } catch (e) {
+        message.textContent = e.message;
+      }
+    };
+
+    onAuthStateChanged(auth, user => {
+      if (user) location.href = "index.html";
+    });
+  </script>
+</body>
+</html>
