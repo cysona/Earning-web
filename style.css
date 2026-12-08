@@ -7,3 +7,26 @@
 .cell.x-cell{color:#c18cff}
 .cell.o-cell{color:#ff72d3}
 .cell.winning-cell{background:linear-gradient(145deg,#39235f,#612b69);border:2px solid #f0a5ff;box-shadow:0 0 18px #c45cff99;transform:scale(.98)}
+
+/* Additional Earnig sections */
+.brand{text-decoration:none;color:var(--text)}
+.page{display:none}.page.active-page{display:block}
+.page-heading{padding:35px 4px 18px}.page-heading h1{font-size:34px;margin:8px 0}
+.panel{padding:22px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#171a34,#101326);box-shadow:0 18px 50px #0005}
+.stat-row,.balance-line{display:flex;justify-content:space-between;align-items:center}.stat-row h2{margin:7px 0}.muted,.field-label{color:var(--muted);font-size:13px}.stat-icon,.ref-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#30204b;color:#d09aff;font-size:23px}
+.progress{height:9px;background:#292d49;border-radius:20px;overflow:hidden;margin:16px 0}.progress span{display:block;height:100%;background:linear-gradient(90deg,#8751ef,#e052cf)}
+.notice{margin:18px 0;padding:14px;border:1px solid #4b3b67;border-radius:13px;background:#211a36;color:#e9ddff;font-size:13px;line-height:1.5}.notice p{margin:5px 0 0;color:#b8b0d0}
+.ad-btn:disabled{opacity:.72;cursor:not-allowed}
+.section-title{font-size:16px;margin:22px 0 12px}.balance-line{padding:12px 0 18px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}.balance-line strong{color:#fff}
+.reward-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.reward{padding:16px 10px;border:1px solid #514477;border-radius:14px;background:#1b1c38;color:#fff;text-align:left;cursor:pointer}
+.reward b{display:block;font-size:24px;color:#d09aff}.reward small{display:block;margin-top:5px;color:#b8b5ce;font-size:11px}
+.ref-hero{text-align:center;padding:8px 0 18px}.ref-icon{margin:auto;font-size:27px}.ref-hero h2{margin:12px 0 5px}.ref-rewards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 22px}.ref-rewards div{padding:14px 10px;border-radius:13px;background:#20213e;text-align:center}.ref-rewards strong{display:block;color:#d09aff;font-size:16px}.ref-rewards small{display:block;color:var(--muted);font-size:10px;margin-top:5px}
+.field-label{display:block;margin-bottom:7px}.copy-row{display:flex;gap:8px;margin-bottom:13px}.copy-row input{min-width:0;flex:1;background:#0d1022;border:1px solid var(--line);border-radius:11px;padding:12px;color:white}.copy-row button{border:0;border-radius:11px;padding:0 15px;background:#493078;color:#fff;font-weight:bold}
+.bottom-nav a{flex:1}.bottom-nav{width:min(100%,620px)}
+.result-banner{margin:14px 0 18px;padding:17px 12px;border-radius:14px;text-align:center;font-size:clamp(17px,5vw,23px);font-weight:900;letter-spacing:1px;line-height:1.35}
+.result-banner.win-result{color:#fff;background:linear-gradient(100deg,#6237c9,#c03fd1);border:1px solid #d18cff;box-shadow:0 8px 28px #9b5cff55}
+.result-banner.draw-result{color:#fff2c8;background:#43351b;border:1px solid #b28b3d}
+.result-banner.hidden{display:none}.cell.x-cell{color:#c18cff}.cell.o-cell{color:#ff72d3}
+.cell.winning-cell{background:linear-gradient(145deg,#39235f,#612b69);border:2px solid #f0a5ff;box-shadow:0 0 18px #c45cff99;transform:scale(.98)}
+@media(max-width:380px){.app{padding-left:12px;padding-right:12px}.panel{padding:17px}.bottom-nav a{min-width:0}}
