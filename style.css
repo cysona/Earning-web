@@ -30,3 +30,10 @@
 .result-banner.hidden{display:none}.cell.x-cell{color:#c18cff}.cell.o-cell{color:#ff72d3}
 .cell.winning-cell{background:linear-gradient(145deg,#39235f,#612b69);border:2px solid #f0a5ff;box-shadow:0 0 18px #c45cff99;transform:scale(.98)}
 @media(max-width:380px){.app{padding-left:12px;padding-right:12px}.panel{padding:17px}.bottom-nav a{min-width:0}}
+
+/* v4: strict single-screen navigation */
+.page { display: none !important; }
+.page.active-page { display: block !important; }
+#gamePanel[hidden] { display: none !important; }
+.bottom-nav { z-index: 1000; }
+.bottom-nav a { cursor: pointer; -webkit-tap-highlight-color: transparent; }
