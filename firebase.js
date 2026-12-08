@@ -9,7 +9,7 @@ import {
 } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
+  apiKey: "AIzaSyB0USXR2wBjs2uBY2Gac2lBRKNQPKAISnw",
   authDomain: "earning-7b059.firebaseapp.com",
   projectId: "earning-7b059",
   storageBucket: "earning-7b059.firebasestorage.app",
